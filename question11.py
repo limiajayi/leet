@@ -386,10 +386,31 @@ class Solution:
                 
         return root
         
+    def floodFill(image, sr: int, sc: int, color: int):
+        #recursively
 
-treeRoot: TreeNode = TreeNode(2, TreeNode(3, TreeNode(1, None, None), None), None)
+        #base case
+        if sr == 0 or sc == 0:
+            image[sr][sc] = color
+            return image
+        else:
+            return Solution.floodFill(image[0:sr - 1][0:sc - 1], sr - 1, sc - 1, color)
 
-print(Solution.invertTree(treeRoot).right.right.val)
+
+
+
+
+
+
+
+
+
+
+
+
+# treeRoot: TreeNode = TreeNode(2, TreeNode(3, TreeNode(1, None, None), None), None)
+
+# print(Solution.invertTree(treeRoot).right.right.val)
 
 
 
