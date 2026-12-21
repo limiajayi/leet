@@ -4,6 +4,7 @@ groupNums :: Eq a => [a] -> [[a]]
 groupNums list = group list
 
 duplicates :: [[a]] -> Bool
+duplicates [] = False
 duplicates [x] = ((length x) > 1)
 duplicates (x:xs) = not (and (((length x) > 1) : [duplicates xs]))
 
