@@ -1,5 +1,6 @@
 // so maybe take each elt out of the array and slice out that number
 // then loop through the rest?
+export {}
 
 function twoSum(nums: number[], target: number): number[] {
     const indices: number[] = []
