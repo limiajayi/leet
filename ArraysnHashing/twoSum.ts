@@ -19,7 +19,7 @@ function twoSum(nums: number[], target: number): number[] {
 };
 
 // units first:
-function unit(arr: number[], target: number, assert: number[], result: number[]): void {
+function printUnitResult(arr: number[], target: number, assert: number[], result: number[]): void {
     console.log(`Array [${arr}] has a target of ${target}\nEXPECTED RESULT: [${assert}]\nACTUAL RESULT: [${result}]\n`)
 }
 
@@ -27,10 +27,10 @@ const test1 =[2,7,11,15]
 const target1 = 9
 const assert1 = [0, 1]
 
-unit(test1, target1, assert1, twoSum(test1, target1));
+printUnitResult(test1, target1, assert1, twoSum(test1, target1));
 
 const test2 = [3, 2, 4] 
 const target2 = 6
 const assert2 = [1, 2]
 
-unit(test2, target2, assert2, twoSum(test2, target2));
+printUnitResult(test2, target2, assert2, twoSum(test2, target2));
