@@ -1,11 +1,12 @@
 function turnToNumber(s: string) {
+    // misleading function name but okay
     const aToZ = "0"
         .repeat(26)
         .split("")
-        .map((c) => Number(c));
+        .map((c) => Number(c)); // new Array(26).fill(0)
 
     for (const char of s) {
-        const index = char.charCodeAt(0) - 97;
+        const index = char.charCodeAt(0) - 97; // key assumption, everything is a small letter
         aToZ[index] += 1;
     }
 
